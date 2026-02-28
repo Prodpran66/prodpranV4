@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าเว็บแนะนำหุ้นเทคโนโลยี - สีสันคลาสสิก</title>
+    <style>
+        /* 1. Reset and Base Styles (Neo-Retro Japanese Colors) */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Tahoma', 'Geneva', sans-serif; /* Keep clean Thai font */
+        }
+
+        /* 2. Top Banner & Main Background */
+        body {
+            /* สีครีมอ่อนๆ Warm cream background */
+            background-color: #faf8f0; 
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            line-height: 1.6;
+        }
+
+        /* 3. Top Banner (Red/Vermillion Strip) */
+        .top-banner {
+            height: 10px;
+            /* สีแดงชาด Vermillion Japanese red */
+            background-color: #bc002d; 
+            width: 100%;
+        }
+
+        /* 4. Header: Bold Colors */
+        header {
+            background-color: transparent; 
+            text-align: center;
+            padding: 50px 0 20px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            font-weight: normal;
+            letter-spacing: 2px;
+            /* สีแดงชาด Vermillion Japanese red */
+            color: #bc002d; 
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 14px;
+            color: #777;
+            letter-spacing: 1px;
+            text-transform: uppercase; /* For English subtext */
+        }
+
+        /* 5. Main Content: Grid & Cards */
+        .main-content {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 40px 20px 60px;
+            /* No grid on main background for clean look */
+        }
+
+        .card-container {
+            display: flex;
+            gap: 25px; /* Comfortable gap */
+            flex-wrap: wrap;
+            justify-content: center;
+            max-width: 1200px;
+        }
+
+        /* 6. Card: Clean & Solid (No hover effects) */
+        .card {
+            background-color: #fff; /* Solid white card */
+            border: 1px solid #dcdcdc; /* Subtle frame */
+            width: 270px;
+            padding: 25px;
+            text-align: center;
+            /* No shadows or transitions */
+        }
+
+        /* ยกเลิกเอฟเฟกต์ Glow/Hover ทั้งหมด NO HOVER EFFECTS */
+        /* .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+            border-color: #d1d1d1;
+        }
+        */
+
+        /* 7. Logo Box: Clean Framing */
+        .logo-box {
+            height: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 25px;
+            border: 1px solid #eee; /* Light inner border */
+            /* No grayscale effect */
+        }
+
+        .logo-box img {
+            max-width: 75%;
+            max-height: 75%;
+            object-fit: contain;
+        }
+
+        /* 8. Card Text: Dark Blue Accents */
+        .card h3 {
+            font-size: 19px;
+            font-weight: normal;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+            /* สีน้ำเงินเข้ม Dark Indigo for emphasis */
+            color: #001f5b; 
+        }
+
+        .card p {
+            font-size: 13px;
+            color: #555;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 25px;
+            padding: 0 10px;
+        }
+
+        /* 9. Button: Solid Blue (No hover) */
+        .btn-info {
+            display: inline-block;
+            text-decoration: none;
+            /* สีขาว White text */
+            color: #fff; 
+            /* สีน้ำเงินเข้ม Dark Indigo background */
+            background-color: #001f5b; 
+            border: 1px solid #000c25;
+            padding: 10px 30px;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            cursor: pointer;
+            /* ยกเลิกเอฟเฟกต์ Glow/Hover ทั้งหมด No hover effects */
+        }
+
+        /* 10. Footer: Minimal End Signature */
+        .footer-strip {
+            padding: 30px 0;
+            text-align: center;
+            font-size: 11px;
+            color: #bbb;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-banner"></div>
+
+    <header>
+        <h1>กระดานแนะนำหุ้นอีคอมเมิร์ซ</h1>
+        <p>E-COMMERCE STOCK SELECTION</p>
+    </header>
+
+    <div class="main-content">
+        <div class="card-container">
+            
+            <div class="card">
+                <div class="logo-box">
+                    <img src="ali.png" alt="Alibaba Logo">
+                </div>
+                <h3>Alibaba Group</h3>
+                <p>ผู้นำด้านอีคอมเมิร์ซและโครงสร้างพื้นฐานดิจิทัลระดับโลก</p>
+                <a href="https://www.tradingview.com/symbols/NYSE-BABA/forecast/" target="_blank" class="btn-info">VIEW DETAILS</a>
+            </div>
+
+            <div class="card">
+                <div class="logo-box">
+                    <img src="ebay.png" alt="eBay Logo">
+                </div>
+                <h3>eBay Inc.</h3>
+                <p>แพลตฟอร์มการซื้อขายออนไลน์ที่เชื่อมต่อผู้คนทั่วทุกมุมโลก</p>
+                <a href="https://www.tradingview.com/symbols/NASDAQ-EBAY/forecast/" target="_blank" class="btn-info">VIEW DETAILS</a>
+            </div>
+
+            <div class="card">
+                <div class="logo-box">
+                    <img src="jd.png" alt="JD Logo">
+                </div>
+                <h3>JD.com</h3>
+                <p>ผู้ให้บริการอีคอมเมิร์ซที่เน้นเทคโนโลยีและลอจิสติกส์ประสิทธิภาพสูง</p>
+                <a href="https://www.tradingview.com/symbols/NASDAQ-JD/forecast/" target="_blank" class="btn-info">VIEW DETAILS</a>
+            </div>
+
+            <div class="card">
+                <div class="logo-box">
+                    <img src="che.png" alt="Chewy Logo">
+                </div>
+                <h3>Chewy</h3>
+                <p>แหล่งรวมผลิตภัณฑ์และบริการสำหรับสัตว์เลี้ยงแบบครบวงจร</p>
+                <a href="https://www.tradingview.com/symbols/NYSE-CHWY/forecast/" target="_blank" class="btn-info">VIEW DETAILS</a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer-strip">
+        <p>EST. 2026 — DESIGNED BY PRODPRAN HARNARONG</p>
+    </div>
+
+</body>
+</html>
